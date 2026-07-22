@@ -1,0 +1,57 @@
+body{
+
+transition:0.5s;
+cursor: default;
+
+}
+
+body.dark{
+
+background:#0f172a;
+
+color:white;
+
+}
+
+body.light{
+
+background:#f8fafc;
+
+color:#111827;
+
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+
+html{
+  scroll-behavior:smooth;
+}
+
+
+body{
+
+  font-family: "Poppins", sans-serif;
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+
+
+}
+
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+::selection{
+
+background:#38bdf8;
+color:#0f172a;
+
+}

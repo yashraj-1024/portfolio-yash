@@ -88,7 +88,8 @@ npm run dev
 https://github.com/yashraj-1024
 
 🔗 LinkedIn:
-https://www.linkedin.com/in/yashraj-pal-88097929a
+https://www.linkedin.com/in/yashrajpal78
+
 
 🌐 Portfolio:
 https://portfolio-yash-zeta.vercel.app

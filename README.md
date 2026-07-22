@@ -1,16 +1,100 @@
-# React + Vite
+# 🚀 Yashraj Pal - Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive portfolio website built using React.js, Vite and Framer Motion to showcase my skills, projects, certifications and contact information.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+🔗 https://portfolio-yash-zeta.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 📸 Screenshot
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+> Add your homepage screenshot here.
+
+![Portfolio Screenshot](./public/screenshot.png)
+
+---
+
+## ✨ Features
+
+- 🚀 Modern UI Design
+- 🎨 Smooth Animations (Framer Motion)
+- 🌙 Responsive Layout
+- 💻 Hero Section with Typewriter Effect
+- 📂 Projects Showcase
+- 🏆 Certifications Section
+- 📧 Contact Form with EmailJS
+- 📱 Mobile Friendly
+- ⬆️ Scroll Progress Bar
+- 🔥 Glassmorphism Design
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Framer Motion
+- React Icons
+- EmailJS
+
+---
+
+## 📂 Project Structure
+
+```
+portfolio-3d
+│
+├── public
+├── src
+│   ├── components
+│   ├── styles
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/yashraj-1024/portfolio-3d.git
+
+cd portfolio-3d
+
+npm install
+
+npm run dev
+```
+
+---
+
+## 👨‍💻 Author
+
+**Yashraj Pal**
+
+📧 Email: yashrajpal562@gmail.com
+
+💻 GitHub:
+https://github.com/yashraj-1024
+
+🔗 LinkedIn:
+https://www.linkedin.com/in/yashraj-pal-88097929a
+
+🌐 Portfolio:
+https://portfolio-yash-zeta.vercel.app
+
+---
+
+## ⭐ Support
+
+If you like this project, please give it a ⭐ on GitHub.
